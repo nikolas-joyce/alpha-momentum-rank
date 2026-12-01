@@ -19186,3 +19186,10 @@ date,ticker,direction,alpha_name
 2026-11-27,TLT,-1,alpha_momentum_rank
 2026-11-27,USO,1,alpha_momentum_rank
 2026-11-27,XLE,1,alpha_momentum_rank
+2026-11-30,EEM,1,alpha_momentum_rank
+2026-11-30,GLD,-1,alpha_momentum_rank
+2026-11-30,HYG,-1,alpha_momentum_rank
+2026-11-30,QQQ,1,alpha_momentum_rank
+2026-11-30,TLT,-1,alpha_momentum_rank
+2026-11-30,USO,1,alpha_momentum_rank
+2026-11-30,XLE,1,alpha_momentum_rank
