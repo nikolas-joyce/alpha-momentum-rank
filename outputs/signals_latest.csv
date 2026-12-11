@@ -19242,3 +19242,10 @@ date,ticker,direction,alpha_name
 2026-12-09,USO,1,alpha_momentum_rank
 2026-12-09,VNQ,1,alpha_momentum_rank
 2026-12-09,XLE,1,alpha_momentum_rank
+2026-12-10,EEM,1,alpha_momentum_rank
+2026-12-10,GLD,-1,alpha_momentum_rank
+2026-12-10,IWM,1,alpha_momentum_rank
+2026-12-10,SLV,-1,alpha_momentum_rank
+2026-12-10,TLT,-1,alpha_momentum_rank
+2026-12-10,USO,1,alpha_momentum_rank
+2026-12-10,XLE,1,alpha_momentum_rank
