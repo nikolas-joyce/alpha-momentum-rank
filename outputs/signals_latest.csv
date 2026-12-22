@@ -19284,3 +19284,17 @@ date,ticker,direction,alpha_name
 2026-12-17,USO,1,alpha_momentum_rank
 2026-12-17,VNQ,1,alpha_momentum_rank
 2026-12-17,XLE,1,alpha_momentum_rank
+2026-12-18,EEM,1,alpha_momentum_rank
+2026-12-18,GLD,-1,alpha_momentum_rank
+2026-12-18,SLV,-1,alpha_momentum_rank
+2026-12-18,TLT,-1,alpha_momentum_rank
+2026-12-18,USO,1,alpha_momentum_rank
+2026-12-18,VNQ,1,alpha_momentum_rank
+2026-12-18,XLE,1,alpha_momentum_rank
+2026-12-21,EEM,1,alpha_momentum_rank
+2026-12-21,GLD,-1,alpha_momentum_rank
+2026-12-21,SLV,-1,alpha_momentum_rank
+2026-12-21,TLT,-1,alpha_momentum_rank
+2026-12-21,USO,1,alpha_momentum_rank
+2026-12-21,VNQ,1,alpha_momentum_rank
+2026-12-21,XLE,1,alpha_momentum_rank
